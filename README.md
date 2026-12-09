@@ -108,9 +108,9 @@ YOLO11s ignore-aware was selected using validation small-vehicle mAP50-95 (0.331
 
 ASAHI increased test small-vehicle recall from 55.09% to 65.74%. Mean detection-pipeline time increased from 16.10 to 143.08 ms per image on a Tesla T4 (three runs on 108 validation images). Timing excludes image loading and interface overhead.
 
-![Precision and recall comparison](Notebooks/figures/precision_recall_asahi.png)
+![Precision and recall comparison](figures/precision_recall_asahi.png)
 
-![Detection comparison on the test set](Notebooks/figures/detection_comparison.png)
+![Detection comparison on the test set](figures/detection_comparison.png)
 
 ## Demo
 
